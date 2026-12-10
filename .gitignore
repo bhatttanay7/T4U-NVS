@@ -1,0 +1,21 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+server/uploads/*
+!server/uploads/.gitkeep
+
+# Private keys, credentials, and database exports
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.cer
+credentials.json
+service-account*.json
+*.dump
+*.backup
+*.sql.gz
+database-export-*.sql

@@ -1,0 +1,14 @@
+USE nvs_t4u_db;
+
+ALTER TABLE shops ADD COLUMN owner_user_id INT NULL;
+ALTER TABLE shops ADD COLUMN owner_theme_key VARCHAR(40) NULL;
+ALTER TABLE shops ADD INDEX idx_shops_owner(owner_user_id);
+ALTER TABLE shops ADD CONSTRAINT fk_shops_owner_user FOREIGN KEY (owner_user_id) REFERENCES users(id) ON DELETE SET NULL;
+
+CREATE TABLE review_replies (
+ id INT AUTO_INCREMENT PRIMARY KEY, review_id INT NOT NULL UNIQUE, owner_user_id INT NOT NULL,
+ body TEXT NOT NULL, created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+ updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+ FOREIGN KEY (review_id) REFERENCES reviews(id) ON DELETE CASCADE,
+ FOREIGN KEY (owner_user_id) REFERENCES users(id) ON DELETE CASCADE
+);
