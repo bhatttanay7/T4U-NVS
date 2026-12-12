@@ -11,6 +11,13 @@ canvas { max-width: 100%; }
 .app-shell { overflow-x: clip; }
 main { width: 100%; }
 .page-wrap { width: 100%; }
+
+/* Keep entrance effects inside the viewport so clipped page edges stay visible. */
+.scroll-reveal.reveal-left,
+.scroll-reveal.reveal-right { transform: translate3d(0, 18px, 0); }
+.scroll-reveal.reveal-left.is-visible,
+.scroll-reveal.reveal-right.is-visible { transform: translate3d(0, 0, 0); }
+
 .find-layout { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 .search-panel,
 .map-panel,
