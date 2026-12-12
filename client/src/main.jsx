@@ -5,6 +5,7 @@ import App from './App.jsx';
 import './style.css';
 import './redo.css';
 import './redesign.css';
+import './responsive.css';
 import 'leaflet/dist/leaflet.css';
 
 createRoot(document.getElementById('root')).render(<React.StrictMode><BrowserRouter><App /></BrowserRouter></React.StrictMode>);
