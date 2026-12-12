@@ -1,0 +1,21 @@
+
+{
+  "id": "/",
+  "name": "T4U - Navsari",
+  "short_name": "T4U",
+  "description": "Discover tea stalls, tea companions and tea experiences in Navsari.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f7f5ed",
+  "theme_color": "#f7f5ed",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
